@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-body: #fff5f8;
+    --bg-card: #ffffff;
+    --pink-dark: #c2255c;       
+    --pink-primary: #f06595;    
+    --pink-hover: #d6336c;
+    --pink-soft: #ffe3ec;
+    --pink-border: #f8bbd0;
+    --pink-badge: #ffdeeb;
+    --text-dark: #3b2832;
+    --text-muted: #866876;
+    --btn-secondary: #a68a97;   
+    --btn-secondary-hover: #8c707d;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-dark);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   NAVBAR ATAS (Pengganti bar hitam PT. Rangga)
+   ========================================= */
+.navbar {
+    background-color: var(--pink-dark);
+    color: #ffffff;
+    padding: 14px 40px;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(194, 37, 92, 0.15);
+    margin-bottom: 32px;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* =========================================
+   CONTAINER & CARD UTAMA
+   ========================================= */
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container-form {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--pink-border);
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(214, 51, 108, 0.06);
+    overflow: hidden;
+}
+
+/* Header Card (Daftar Karyawan / Tambah Karyawan Baru) */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    background-color: #fff9fb;
+    border-bottom: 1px solid var(--pink-border);
+}
+
+.card-header h2 {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--pink-dark);
+    margin: 0;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+/* =========================================
+   ALERT SUKSES (Data berhasil ditambahkan)
+   ========================================= */
+.alert-success {
+    background-color: #ffe3ec;
+    color: #a61e4d;
+    border: 1px solid #faa2c1;
+    padding: 12px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 13.5px;
+}
+
+/* =========================================
+   TOMBOL (Tambah, Simpan Data, Batal)
+   ========================================= */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 16px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-pink {
+    background-color: var(--pink-primary);
+    color: #ffffff;
+}
+
+.btn-pink:hover {
+    background-color: var(--pink-hover);
+}
+
+.btn-secondary {
+    background-color: var(--btn-secondary);
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: var(--btn-secondary-hover);
+}
+
+/* =========================================
+   TABEL DAFTAR KARYAWAN
+   ========================================= */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--pink-border);
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+thead {
+    background-color: var(--pink-dark);
+    color: #ffffff;
+}
+
+th {
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+td {
+    padding: 12px 16px;
+    font-size: 13.5px;
+    border-bottom: 1px solid var(--pink-soft);
+    color: var(--text-dark);
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: #fff9fb;
+}
+
+/* Baris kosong "No data available." */
+.empty-row {
+    text-align: center;
+    background-color: #fffbfc;
+    color: var(--text-muted);
+    padding: 18px;
+}
+
+/* Badge Posisi (seperti pill "Project Manager") */
+.badge-posisi {
+    display: inline-block;
+    background-color: var(--pink-badge);
+    color: var(--pink-dark);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid var(--pink-border);
+}
+
+/* =========================================
+   FORM TAMBAH KARYAWAN BARU
+   ========================================= */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 14px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13.5px;
+    color: var(--text-dark);
+    background-color: #ffffff;
+    border: 1px solid var(--pink-border);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus {
+    border-color: var(--pink-primary);
+    box-shadow: 0 0 0 3px rgba(240, 101, 149, 0.15);
+}
+
+/* Input Group untuk Gaji (Rp | input) */
+.input-group {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+}
+
+.input-group-text {
+    display: flex;
+    align-items: center;
+    padding: 10px 14px;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--pink-dark);
+    background-color: var(--pink-soft);
+    border: 1px solid var(--pink-border);
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+}
+
+.input-group .form-control {
+    border-radius: 0 8px 8px 0;
+}
+
+.form-text {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+/* Posisi tombol Batal & Simpan Data di pojok kanan bawah */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 24px;
+}
